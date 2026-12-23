@@ -78,5 +78,3 @@ public class Editor{
 
     public static void Start(){
         var file = new StringBuilder();
-
-        do{
