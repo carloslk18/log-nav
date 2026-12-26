@@ -74,4 +74,3 @@ public class Editor{
         Console.WriteLine("Editor Mode");
         Console.WriteLine("-----------");
         Start();
-    }
